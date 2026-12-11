@@ -9,12 +9,14 @@
     "typecheck": "tsc -p tsconfig.json",
     "test": "node --test packages/core/test/core.test.ts",
     "check": "pnpm typecheck && pnpm test && pnpm build",
-    "package:vscode": "pnpm build && pnpm --filter dormant-vscode run package"
+    "package:vscode": "pnpm build && pnpm --filter dormant-vscode run package",
+    "icon": "node scripts/make-icon.mjs"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "@types/vscode": "~1.90.0",
     "esbuild": "^0.25.0",
+    "sharp": "^0.35.6",
     "typescript": "~5.9.3"
   },
   "engines": {

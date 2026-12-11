@@ -5,6 +5,15 @@
   "version": "0.1.0",
   "publisher": "shakib-mehrab",
   "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#1E1B4B",
+    "theme": "dark"
+  },
+  "homepage": "https://github.com/shakib-mehrab/dormant#readme",
+  "bugs": {
+    "url": "https://github.com/shakib-mehrab/dormant/issues"
+  },
   "engines": {
     "vscode": "^1.90.0"
   },
