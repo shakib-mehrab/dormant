@@ -1,0 +1,23 @@
+{
+  "name": "dormant-monorepo",
+  "private": true,
+  "type": "module",
+  "description": "Put idle projects to sleep to free disk space, and wake them up when you open them again.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test packages/core/test/core.test.ts",
+    "check": "pnpm typecheck && pnpm test && pnpm build",
+    "package:vscode": "pnpm build && pnpm --filter dormant-vscode run package"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/vscode": "~1.90.0",
+    "esbuild": "^0.25.0",
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

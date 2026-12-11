@@ -1,0 +1,24 @@
+{
+  "name": "dormant-cli",
+  "version": "0.1.0",
+  "description": "Put idle projects to sleep (remove node_modules, .venv, build caches) to free disk space, and wake them up with one command.",
+  "type": "module",
+  "bin": {
+    "dormant": "./dist/dormant.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "node_modules",
+    "disk-space",
+    "cleanup",
+    "pnpm",
+    "venv",
+    "cli"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+packages:
+  - packages/cli
+  - packages/vscode
+
+allowBuilds:
+  esbuild: true
+  '@vscode/vsce-sign': true
+  # keytar only stores marketplace login tokens and needs a C++ toolchain; not needed to package
+  keytar: false
